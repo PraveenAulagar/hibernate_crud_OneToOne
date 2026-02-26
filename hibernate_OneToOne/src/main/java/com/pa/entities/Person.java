@@ -36,7 +36,7 @@ public class Person {
 	@Column
 	private int age;
 	//cascadeType.all will save,update automatically the details of address into person
-	@OneToOne(cascade = CascadeType.ALL)
+	@OneToOne()
 	@JoinColumn
 	private Address address;
 	
